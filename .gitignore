@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+keys.json
+keys.json.tmp
+schwab_token.json
+*.pem
+*.key
+
+# Runtime state, logs and journals (per machine)
+state.json
+settings.json
+control.json
+live_status.json
+bot.log
+journal/
+journal_backtest/
+learned_weights.json
+weights_history.jsonl
+overnight_state*.json
+overnight_journal/
+backtest_baseline.json
+.events_checked
+trades.csv
+
+# Market data and research outputs (licensed / large; download your own)
+data/
+research/**/*.log
+research/wf2/
+stockedup_tracker/data/transcripts/
+stockedup_tracker/data/calls.csv
+
+# Personal AI notes
+CLAUDE.local.md
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

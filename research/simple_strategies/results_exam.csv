@@ -1,0 +1,8 @@
+test,trades,avg_net_bp,avg_gross_bp,win,t,sharpe,maxdd,pct_per_year,years_up,by_year,strat
+FINAL EXAM 2024-26 (trend),1331,4.79,6.79,58.6,1.99,1.17,-9.2,10.63,2/3,2024:+19.4 2025:+12.7 2026:-0.2,"Overnight hold (buy close, sell next open)"
+FINAL EXAM 2024-26 (candle5),1468,-0.75,1.25,22.1,-0.44,-0.26,-12.8,-1.83,1/3,2024:-1.2 2025:+1.4 2026:-5.7,Opening-range breakout
+FINAL EXAM 2024-26 (follow1.0),200,-12.62,-10.62,48.5,-1.03,-0.6,-17.0,-4.21,2/3,2024:+0.0 2025:-13.5 2026:+0.8,Gap fade / gap-and-go
+FINAL EXAM 2024-26 (rev-day0.5),226,-3.7,-1.7,46.0,-1.33,-0.78,-5.9,-1.39,1/3,2024:+0.3 2025:-3.0 2026:-1.5,Last-half-hour momentum / reversal
+FINAL EXAM 2024-26 (prevclose),46,13.82,15.82,52.2,1.02,0.59,-1.4,1.06,2/3,2024:+3.0 2025:+0.3 2026:-0.1,Pre-Fed-decision drift
+FINAL EXAM 2024-26 (ma200),1331,5.8,5.81,55.8,1.56,0.91,-11.9,12.86,3/3,2024:+22.8 2025:+13.2 2026:+2.6,Trend filter swing (vs buy & hold)
+benchmark buy&hold 2024-26,1474,6.71,6.71,55.9,1.56,0.91,-20.9,16.47,3/3,2024:+22.8 2025:+18.9 2026:+7.7,Trend filter swing (vs buy & hold)

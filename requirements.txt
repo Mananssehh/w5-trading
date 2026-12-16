@@ -1,0 +1,7 @@
+numpy
+pandas
+alpaca-py>=0.40
+scikit-learn==1.9.1
+joblib
+yfinance        # optional: delayed index-futures data (futures_source = "yahoo")
+schwab-py<2.0   # optional: free real-time order flow, order book and futures from a Schwab account

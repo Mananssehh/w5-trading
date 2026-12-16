@@ -45,10 +45,9 @@ python backtest.py --synthetic --days 30     # exits 0
 Plus, for money paths: a `--dry-run` session during market hours by the runtime owner.
 Next step (later task, needs approval): a GitHub Actions workflow running the two commands on every PR.
 
-**Branch protection:** because w5-trading is public, GitHub Free can enforce rules on `main` (require a pull
-request, require an approval, block force-pushes) with a ruleset under Settings → Rules. Private repos would need
-GitHub Pro or Team for this. [CONFIRMED, GitHub docs on rulesets] Turning it on is a repo-settings change for
-the owner to make; until then, "no direct pushes to `main`" is a convention.
+**Branch protection:** GitHub enforces rules on `main` (require a pull request, require an approval, block
+force-pushes) for private repos only with GitHub Pro, Team or Enterprise. [CONFIRMED, GitHub docs on rulesets]
+On GitHub Free, "no direct pushes to `main`" is a convention we both keep.
 
 ## 4.6 Staying current and resolving conflicts
 ```bash

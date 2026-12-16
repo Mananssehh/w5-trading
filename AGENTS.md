@@ -53,9 +53,9 @@ by the person who owns the runtime (see Constraints).
   `APCA_*` / `SCHWAB_*` variables. Use `.env.example` for names only.
 - **One runtime per Alpaca account.** Only the runtime owner (see `docs/PROJECT_STATE.md`) runs `bot.py`
   without `--dry-run` against the shared paper account. Each person uses their own paper keys for their own runs.
-- **This repository is public.** Anyone can read every commit forever. Never commit keys, account numbers,
-  broker statements, real trade journals, personal details or licensed market data. Removing a file later does
-  not remove it from history.
+- **Private is not a secret store.** Never commit keys, account numbers, broker statements, real trade journals
+  or licensed market data. Removing a file later does not remove it from history, and the repo could be shared
+  or made public one day.
 - **Never commit runtime files or market data:** `state.json`, `settings.json`, `journal*/`, `data/`, logs.
 - `scikit-learn==1.9.1` is pinned because the saved models need it. Do not bump it without retraining.
 - Live stops are checked only at 1-minute bar close; backtests fill inside the bar. Treat backtest results as optimistic.

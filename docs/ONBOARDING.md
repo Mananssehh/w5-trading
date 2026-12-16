@@ -8,7 +8,7 @@ Commands are for macOS/Linux; Windows equivalents are in brackets.
 | What | How to get it | Who acts |
 |---|---|---|
 | GitHub account | github.com | You |
-| Push access to `Mananssehh/w5-trading` (public: anyone can read it) | Manansseh adds your GitHub username as a collaborator; accept the email/notification | Manansseh, then you |
+| Access to `Mananssehh/w5-trading` (private) | Manansseh adds your GitHub username as a collaborator; accept the email/notification | Manansseh, then you |
 | Alpaca **paper** account and keys | Sign up at alpaca.markets → Paper trading → API Keys → Generate. Free. Your own, never shared | You |
 | Schwab Trader API (optional) | developer.schwab.com app + a Schwab brokerage account; approval can take days | You, optional |
 | AI tools | Your own Claude / Cursor (Grok Build) / ChatGPT accounts. Nothing is shared at account level | You |

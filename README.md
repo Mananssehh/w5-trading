@@ -4,4 +4,4 @@ Shared workspace for our trading research projects. The first project is a paper
 
 Start with `AGENTS.md` (project context for people and AI assistants) and `docs/ONBOARDING.md` once they are merged.
 
-This repository is public: never commit keys, account details, real trade journals or market data.
+Private repository. Even so, never commit keys, account details, real trade journals or market data.
